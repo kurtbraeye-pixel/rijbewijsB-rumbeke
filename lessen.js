@@ -156,4 +156,16 @@ const LESSEN = [
     ],
     filmpjes: [],
   },
+  { nr: 12,
+    woorden: [
+      { titel: "Moeilijke woorden les 12", link: "https://www.bookwidgets.com/play/yG-LaXp2-iQAFy6uGKQAAA/MJC7JM4/rbw-woorden-les?teacher_id=5224745826516992" },
+    ],
+    huiswerk: [
+      { titel: "Huiswerk les 12", link: "https://www.bookwidgets.com/play/om8BekH3-iQAEe-0OKQAAA/FJCSMFS/rbw-huiswerk-le?teacher_id=5224745826516992" },
+    ],
+    oefenen: [
+      { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/HEY7YWEU-iQAFY2vd6QAAA/5JQKN58/rbw-extra-oefen?teacher_id=5224745826516992" },
+    ],
+    filmpjes: [],
+  },
 ];
