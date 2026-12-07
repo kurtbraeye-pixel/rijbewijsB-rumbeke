@@ -2,7 +2,6 @@
   Materiaal per les.
   Voeg per onderdeel items toe, bijvoorbeeld:
     { titel: "Woordenlijst les 1", link: "materiaal/les1-woorden.pdf" }
-    { titel: "Filmpje: de rotonde", link: "https://www.youtube.com/watch?v=..." }
   Een lege lijst [] toont "Nog geen materiaal".
 */
 const LESSEN = [
@@ -18,9 +17,6 @@ const LESSEN = [
       { titel: "Extra oefening 2", link: "https://www.bookwidgets.com/play/T1hV9aYN-iQAF0NNWyQAAA/RH9QXR2/rbw-extra-oefen?teacher_id=5224745826516992" },
       { titel: "Extra oefening 3", link: "https://www.bookwidgets.com/play/LJiqaLAN-iQAEQnbccQAAA/DH7S9DG/rbw-huiswerk-le?teacher_id=5224745826516992" },
     ],
-    filmpjes: [
-      { titel: "Filmpje les 1", link: "https://www.youtube.com/watch?v=NGAYzmEZaGA" },
-    ],
   },
   { nr: 2,
     woorden: [
@@ -33,7 +29,6 @@ const LESSEN = [
       { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/GNKFUP" },
       { titel: "Extra oefening 2", link: "https://www.bookwidgets.com/play/PFFWXPU" },
     ],
-    filmpjes: [],
   },
   { nr: 3,
     woorden: [
@@ -45,9 +40,6 @@ const LESSEN = [
     oefenen: [
       { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/yBvKj9h--iQAEQykGGQAAA/JJPDGJT/rbw-extra-oefen?teacher_id=5224745826516992" },
     ],
-    filmpjes: [
-      { titel: "Filmpje les 3", link: "https://www.youtube.com/watch?v=UWQPHT3gTt8" },
-    ],
   },
   { nr: 4,
     woorden: [
@@ -57,9 +49,6 @@ const LESSEN = [
       { titel: "Huiswerk les 4", link: "https://www.bookwidgets.com/play/FH94AFX" },
     ],
     oefenen: [],
-    filmpjes: [
-      { titel: "Filmpje les 4", link: "https://www.youtube.com/watch?v=E7_rRe5IBew" },
-    ],
   },
   { nr: 5,
     woorden: [
@@ -71,9 +60,6 @@ const LESSEN = [
     oefenen: [
       { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/JHA2RJB" },
     ],
-    filmpjes: [
-      { titel: "Filmpje les 5", link: "https://www.youtube.com/watch?v=gz8CeS_zccE" },
-    ],
   },
   { nr: 6,
     woorden: [
@@ -84,9 +70,6 @@ const LESSEN = [
     ],
     oefenen: [
       { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/THAW6TG" },
-    ],
-    filmpjes: [
-      { titel: "Filmpje les 6", link: "https://www.youtube.com/watch?v=DQdDp_KkDHk" },
     ],
   },
   { nr: 7,
@@ -101,7 +84,6 @@ const LESSEN = [
       { titel: "Extra oefening 2", link: "https://www.bookwidgets.com/play/LFQD7L2" },
       { titel: "Extra oefening 3", link: "https://www.bookwidgets.com/play/WFQUGWN" },
     ],
-    filmpjes: [],
   },
   { nr: 8,
     woorden: [
@@ -113,7 +95,6 @@ const LESSEN = [
     oefenen: [
       { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/QJMANQE" },
     ],
-    filmpjes: [],
   },
   { nr: 9,
     woorden: [
@@ -126,7 +107,6 @@ const LESSEN = [
       { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/PFFWXPU" },
       { titel: "Extra oefening 2", link: "https://www.bookwidgets.com/play/HH6SRHR" },
     ],
-    filmpjes: [],
   },
   { nr: 10,
     woorden: [
@@ -140,7 +120,6 @@ const LESSEN = [
       { titel: "Extra oefening 2", link: "https://www.bookwidgets.com/play/CS2MCJ" },
       { titel: "Extra oefening 3", link: "https://www.bookwidgets.com/play/VGQX8VU" },
     ],
-    filmpjes: [],
   },
   { nr: 11,
     woorden: [
@@ -154,7 +133,6 @@ const LESSEN = [
       { titel: "Extra oefening 2", link: "https://www.bookwidgets.com/play/EFED5ES" },
       { titel: "Extra oefening 3", link: "https://www.bookwidgets.com/play/2EHNK2R" },
     ],
-    filmpjes: [],
   },
   { nr: 12,
     woorden: [
@@ -166,6 +144,5 @@ const LESSEN = [
     oefenen: [
       { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/HEY7YWEU-iQAFY2vd6QAAA/5JQKN58/rbw-extra-oefen?teacher_id=5224745826516992" },
     ],
-    filmpjes: [],
   },
 ];

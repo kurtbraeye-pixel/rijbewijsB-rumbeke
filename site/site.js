@@ -3,9 +3,7 @@
     { sleutel: "woorden",  naam: "Moeilijke woorden", icoon: "site/icoon-woorden.png" },
     { sleutel: "huiswerk", naam: "Huiswerk",          icoon: "site/icoon-huiswerk.png" },
     { sleutel: "oefenen",  naam: "Extra oefenen",     icoon: "site/icoon-oefenen.png" },
-    { sleutel: "filmpjes", naam: "Filmpjes",          icoon: null },
   ];
-  const PLAY = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="9" width="40" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M20 17v14l12-7z" fill="currentColor"/></svg>';
 
   const doel = document.getElementById("lessen");
 
@@ -45,13 +43,9 @@
       const items = les[o.sleutel] || [];
       const blok = maak("section", "blok");
       const kop = maak("h2");
-      if (o.icoon) {
-        const img = maak("img");
-        img.src = o.icoon; img.alt = ""; img.width = 40; img.height = 40;
-        kop.appendChild(img);
-      } else {
-        const s = maak("span", "svg"); s.innerHTML = PLAY; kop.appendChild(s);
-      }
+      const img = maak("img");
+      img.src = o.icoon; img.alt = ""; img.width = 40; img.height = 40;
+      kop.appendChild(img);
       kop.appendChild(document.createTextNode(o.naam));
       blok.appendChild(kop);
 
@@ -94,7 +88,7 @@
     doel.appendChild(det);
   });
 
-  // Kijker: opent oefeningen en filmpjes in de site zelf
+  // Kijker: opent de oefeningen in de site zelf
   const kijker = maak("div", "kijker");
   kijker.hidden = true;
   kijker.setAttribute("role", "dialog");

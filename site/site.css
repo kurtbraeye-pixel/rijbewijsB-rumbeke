@@ -29,8 +29,7 @@ main{width:min(760px,100% - 32px);margin:auto;padding:20px 0}
 .inhoud{display:grid;gap:10px;padding:0 12px 14px}
 .blok{background:var(--zacht);border-radius:12px;padding:10px 14px}
 .blok h2{display:flex;align-items:center;gap:12px;margin:0;font-size:1.1rem}
-.blok h2 img,.blok h2 .svg{width:40px;height:40px;flex:none}
-.blok h2 .svg{color:#000;display:block}
+.blok h2 img{width:40px;height:40px;flex:none}
 .blok ul{list-style:none;margin:8px 0 2px;padding:0;display:grid;gap:6px}
 .blok li{display:flex;gap:6px;align-items:stretch}
 .blok li a{flex:1;min-width:0}
@@ -64,6 +63,7 @@ footer{width:min(760px,100% - 32px);margin:auto;padding:12px 0 32px;color:var(--
 
 @media (min-width:640px){
   .inhoud{grid-template-columns:1fr 1fr}
+  .blok:nth-child(3){grid-column:1 / -1}
   .ligo{height:80px}
   .gezicht{height:80px;width:80px}
   .banner-in{min-height:300px}
