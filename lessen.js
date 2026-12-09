@@ -145,4 +145,15 @@ const LESSEN = [
       { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/HEY7YWEU-iQAFY2vd6QAAA/5JQKN58/rbw-extra-oefen?teacher_id=5224745826516992" },
     ],
   },
+  { nr: 13,
+    woorden: [
+      { titel: "Moeilijke woorden les 13", link: "https://www.bookwidgets.com/play/Fg631Zs5-iQAFik4WyQAAA/HJCHZHK/rbw-woorden-les?teacher_id=5224745826516992" },
+    ],
+    huiswerk: [
+      { titel: "Huiswerk les 13", link: "https://www.bookwidgets.com/play/cAuMxerl-iQAFlqIckgAAA/6EGZM65/rbw-huiswerk-le?teacher_id=5224745826516992" },
+    ],
+    oefenen: [
+      { titel: "Extra oefening 1", link: "https://www.bookwidgets.com/play/7QTuSZTm-iQAEPr0u6QAAA/TJN6KTE/rbw-extra-oefen?teacher_id=5224745826516992" },
+    ],
+  },
 ];
